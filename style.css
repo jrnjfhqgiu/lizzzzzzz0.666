@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: "Times New Roman", serif;
+  font-weight: normal;
+  background-color: #ffc0cb;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.pantalla { display: none; padding: 40px; position: relative; }
+.pantalla.active { display: block; }
+
+h1, h2, p { font-weight: normal; }
+
+button {
+  font-family: "Times New Roman", serif;
+  font-size: 22px;
+  padding: 12px 25px;
+  border-radius: 10px;
+  border: none;
+  background: #b22222;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover { transform: scale(1.1); }
+
+.oculto { display: none; }
+
+/* PUZZLE */
+#puzzleContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 120px);
+  gap: 5px;
+  justify-content: center;
+}
+.pieza {
+  width: 120px;
+  height: 120px;
+  background-image: url("foto.jpg");
+  background-size: 400% 400%;
+  cursor: pointer;
+}
+
+/* SOPA */
+#sopaContainer span {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  margin: 2px;
+  cursor: pointer;
+}
+.correct { background: lightgreen; }
+.incorrect { background: lightcoral; }
+
+/* CORAZONES */
+#corazonesContainer {
+  height: 400px;
+  cursor: crosshair;
+}
+.corazon {
+  position: absolute;
+  color: red;
+  font-size: 22px;
+}
+
+/* CONTADOR */
+#contador { font-size: 70px; }
+
+/* SOBRE */
+#sobreRojo {
+  font-size: 80px;
+  cursor: pointer;
+}
+#carta {
+  background: #fff;
+  margin: 20px auto;
+  padding: 20px;
+  width: 80%;
+  border-radius: 10px;
+}

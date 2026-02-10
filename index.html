@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>San Valentín</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="musicaFondo" loop>
+  <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<!-- INICIO -->
+<div id="inicio" class="pantalla active">
+  <h1>Inicia el juego mi amorrrrrr ❤️</h1>
+  <button id="btnEmpezar">Empezar</button>
+  <div id="corazonesInicio"></div>
+</div>
+
+<!-- NIVEL 1 -->
+<div id="nivel1" class="pantalla">
+  <h2>Completa el puzzle</h2>
+  <div id="puzzleContainer"></div>
+  <div id="nivel1Frase" class="oculto">
+    <p>Todo tiene sentido cuando estamos juntas, porque siempre encontramos la manera de encajar.</p>
+    <button class="btnContinuar" data-next="nivel2">Continuar</button>
+  </div>
+</div>
+
+<!-- NIVEL 2 -->
+<div id="nivel2" class="pantalla">
+  <h2>Sopa de letras</h2>
+  <div id="sopaContainer"></div>
+  <div id="nivel2Frase" class="oculto">
+    <button class="btnContinuar" data-next="nivel3">Continuar</button>
+  </div>
+</div>
+
+<!-- NIVEL 3 -->
+<div id="nivel3" class="pantalla">
+  <h2>Dispara a los corazones 💘</h2>
+  <p>(Usa el cursor como arma)</p>
+  <div id="corazonesContainer"></div>
+  <div id="nivel3Frase" class="oculto">
+    <button class="btnContinuar" data-next="nivel4">Continuar</button>
+  </div>
+</div>
+
+<!-- NIVEL 4 -->
+<div id="nivel4" class="pantalla">
+  <h2>Espera 16 segundos sin tocar nada</h2>
+  <div id="contador">16</div>
+  <div id="nivel4Frase" class="oculto">
+    <p>Incluso cuando toque esperar, lo haría toda la vida si se trata de ti.</p>
+    <button class="btnContinuar" data-next="nivel5">Continuar</button>
+  </div>
+</div>
+
+<!-- NIVEL 5 -->
+<div id="nivel5" class="pantalla">
+  <h2>¿Quieres ser mi San Valentín? ❤️</h2>
+  <button id="btnSi">Sí</button>
+  <button id="btnNo">No</button>
+
+  <div id="mensajeFinal" class="oculto">
+    <p>Te amo sin importar qué y siempre lo haré.</p>
+    <button id="btnCarta">Continuar</button>
+  </div>
+
+  <!-- SOBRE -->
+  <div id="sobre" class="oculto">
+    <div id="sobreRojo">💌</div>
+    <div id="carta">
+      <p>
+Hola, mi amor. Hoy es nuestro primer San Valentín juntas y estoy muy, muy feliz...
+<br><br>
+[⚠️ AQUÍ VA TODA TU CARTA TAL CUAL LA ESCRIBISTE, NO LA TOCO]
+<br><br>
+Con amor, Day ❤️
+      </p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
